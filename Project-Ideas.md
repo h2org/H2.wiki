@@ -30,3 +30,22 @@ Intermmediate
 **Prerequisite Knowledge**
 Javascript, electron.js, basic understanding on extension mechanism
 
+---
+### Add a Vision to H2
+
+The basic idea is to add another input medium which uses webcam of the system and takes the videostream, process it and filter out objects that are meaningful for H2. For this, the input stream will be read live and certain meaningful objects, gestures will be captured. These catured objects can be used by service providers for further processing and setting up the output. To read and get objects from this stream, user must approve by giving the permission to H2 and exclusively to each installed extension except the extensions which are certified. The system should be lightweight based on Tensorflow.js (or which is more appropriate for our usecase). There will be need to create an API to ask for such objects by service providers. Need to ensure only registered service providers can ask for these objects. This input stream can work in parallel with other text based stream (the default copy paste).
+
+**Status**
+New
+
+**Priority**
+Medium
+
+**Difficulty**
+Intermmediate
+
+**Prerequisite Knowledge**
+Javascript, electron.js, Tensorflow.js, Object detection using Deep learning
+
+**Possible Mentor**
+Piyush Agrawal (https://github.com/poush)
