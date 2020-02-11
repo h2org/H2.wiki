@@ -1,6 +1,6 @@
 ## Getting Started
 
-This page contains a list of potential project ideas that we are keen to develop during RGSoC 2019. If you would like to apply as a RGSoC student, please follow these three steps to get started:
+This page contains a list of potential project ideas that we are keen to develop during RGSoC 2020. If you would like to apply as a RGSoC student, please follow these three steps to get started:
 
 Read through this page and identify the project ideas you find interesting. Play around with our tools!
 Join us on [Gitter](https://gitter.im/h2org/community) and talk with us regarding those projects.
@@ -17,9 +17,12 @@ h2mail@googlegroups.com
 
 ## Ideas
 
-### Create Extension Mechanism
+### H2 Core Extension framework
+We're in process of moving out the core framework of what makes H2 work to a new place [here](https://github.com/h2org/h2-core). H2 was written to be extensible so new features (like adding media sources for the Picture-in-Picture mini browser) could be added on top of a consistent and easy core framework. But a year down, with a retrospective eye we are seeing that we're still missing out on some very fun things that would be possible with H2. So we're now rewriting that core, making it even more easier to extend exposing APIs to support third party extensions. 
 
-The project is to create an API for extensions which will allow users to create, install and update extensions for H2. The 3-interface system which is input - service provider - output will be coupled with the enabled extension and they can listen for inputs and register their own service providers to provide an output. In this API preference is given to original service providers of H2 and only certified extensions can override them. This project is good and challenging. It will require you to understand how extension mechanism works and then implement the best way for H2.
+Contributors for this project will be helping us implement the vision, building and documenting the APIs supporting the extension mechanism.
+
+Skills required: Typescript, Design Patterns
 
 **Status**
 This idea is new.
@@ -28,15 +31,15 @@ This idea is new.
 Intermediate
 
 **Prerequisite Knowledge**
-Javascript, electron.js, the basic understanding of the extension mechanism
+TypeScript, the basic understanding of the extension mechanism
 
 **Possible Mentor**
 Piyush Agrawal (https://github.com/poush)
 
 ---
-### Add a Vision to H2
+### Capturing new input types
 
-The basic idea is to add another input medium which uses webcam of the system and takes the video stream, process it and filter out objects that are meaningful for H2. For this, the input stream will be read live and certain meaningful objects, gestures will be captured. These captured objects can be used by service providers for further processing and setting up the output. To read and get objects from this stream, the user must approve by giving the permission to H2 and exclusively to each installed extension except the extensions which are certified. The system should be lightweight based on Tensorflow.js (or which is more appropriate for our use case). There will need to create an API to ask for such objects by service providers. Need to ensure only registered service providers can ask for these objects. This input stream can work in parallel with other text-based streams (the default copy paste).
+Currently, H2 registers clipboard events watching the end user's copy-paste actions. You could help us add more inputs like webcam and that opens up possibilities for H2 to have extensions that do video processing which will add much more interactivity and creativity. We'll also like to provide easy APIs to do basic tasks like object and face recognition.
 
 **Status**
 New
@@ -48,7 +51,7 @@ Medium
 Intermediate
 
 **Prerequisite Knowledge**
-Javascript, electron.js, Tensorflow.js, Object detection using Deep learning
+Typescript, electron.js, Tensorflow.js, Object detection using Deep learning
 
 **Possible Mentor**
 Piyush Agrawal (https://github.com/poush)
@@ -57,7 +60,7 @@ Piyush Agrawal (https://github.com/poush)
 
 ### Add Storage Mechanism
 
-This project requires you to add a storage mechanism with required APIs so that service providers, extensions, and other interfaces can ask for storage. This storage will be primarily used for storing preferences while providing an option to service providers to store temporary, and permanent files. With this, there will be a preferences windows which will allow the user to see how much storage is being used by H2 and other extensions individually. Allowing them to clear the temporary and permanent files. These storages will allow extensions and services to perform scheduled tasks to improve user experience.
+This project requires you to add a storage mechanism with required APIs so that extensions and other interfaces can ask for storage. This storage will be primarily used for storing preferences while providing an option to our extensions to request storage of temporary, and permanent files through our core APIs. With this, there will be a preferences windows which will allow the user to see how much storage is being used by H2 and other extensions individually. Allowing them to clear the temporary and permanent files. These storages will allow extensions and services to perform scheduled tasks to improve user experience.
 
 **Status**
 New
@@ -69,7 +72,7 @@ Low
 Easy
 
 **Prerequisite Knowledge**
-Javascript, electron.js
+Typescript, electron.js
 
 **Possible Mentor**
 Piyush Agrawal (https://github.com/poush)
