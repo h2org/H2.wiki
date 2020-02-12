@@ -1,6 +1,6 @@
 ## Getting Started
 
-This page contains a list of potential project ideas that we are keen to develop during RGSoC 2019. If you would like to apply as a RGSoC student, please follow these three steps to get started:
+This page contains a list of potential project ideas that we are keen to develop during RGSoC 2020. If you would like to apply as a RGSoC student, please follow these three steps to get started:
 
 Read through this page and identify the project ideas you find interesting. Play around with our tools!
 Join us on [Gitter](https://gitter.im/h2org/community) and talk with us regarding those projects.
